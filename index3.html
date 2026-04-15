@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta name="description" content="the website deal with ict online courses"/>
+	    <link rel="stylesheet" type="text/css" href="style3.css">
+		<script>
+		function transform_text()
+	{
+		 document.getElementById("mag").src="images/sta.jpg";
+	}
+	function alter_background()
+	{
+		var text = document.getElementById("pac").style.backgroundColor = "red";
+	}
+	function normal_text()
+	{
+		var text = document.getElementById("pac").style.backgroundColor = "";
+	}
+	function new_image()
+	{
+		var change_image = document.getElementById("image").src="images/pat.jpg";
+	}
+	function old_image()
+	{
+		var return_image = document.getElementById("image").src="images/mba.jpg";
+	}
+	
+	function new_paragraph()
+	{
+		//create heading
+		var element_heading = document.createElement("h1");
+		var container = document.getElementById("wrap");
+		container.appendChild(element_heading);
+		var text_heading = document.createTextNode("The law of Intercessor by Dag Heward-Mills");
+		element_heading.appendChild(text_heading);
+		element_heading.setAttribute("id", "para_color");
+		
+		//create paragraph
+		var element = document.createElement("p");
+		
+		container.appendChild(element);
+		var text = document.createTextNode("For i know that in me(that is, in my flesh)dwelleth no good thing: for to will is present with me, but how to perform that which is good i find not.");
+		element.appendChild(text);
+		
+		element.setAttribute("id", "para_color");
+	}
+	
+	function remove_elements()
+	{
+		//remove heading
+		var heading = document.getElementsByTagName("h1")[0];
+		var parent = heading.parentNode;
+		parent.removeChild(heading);
+		
+		//remove paragraph
+		var paragraph = document.getElementsByTagName("p")[2];
+		parent.removeChild(paragraph);
+	}
+	function validate_form()
+	{
+		var name_box = document.getElementById("name");
+		var address_box = document.getElementById("address");
+		var phone_box = document.getElementById("phone");
+		var email_box = document.getElementById("email");
+		
+		if(name_box.value.length=="" || address_box.value.length=="" || phone_box.value.length=="" || emil_box.value.length=="")
+		{
+			alert("you must enter atleast one character in the box");
+			name_box.focus();
+			name_box.style.border ="3px solid red";
+			return false;
+		}
+	}
+	function display_text()
+	{
+		var confirmation = confirm("This button will dissappear as soon as you click ok");
+		if(confirmation == true)
+		{
+			document.write("Congratulation, you are the winner");
+		    document.getElementById("put").style.visibility ="hidden";
+		}
+		else
+		{
+			return false;
+		}
+	}
+	function redirect_out()
+	{
+		window.location ="https://mbaogu2000.github.io/new-p/";
+	}
+	
+		
+		</script>
+			
+		
+		
+	</head>
+	<body>
+	<img src="images/glo.jpg" width="300" height="200" id="mag">
+	
+	<br><br>
+	<button onclick="transform_text()" id="but">Click to change image </button>
+	<p id="pac" onmouseover="alter_background()" onmouseout="normal_text()">We are learning javascript to know how to design websites</p>
+	<img src="images/mba.jpg" width="300" height="200" id="image" onmouseover="new_image()" onmouseout="old_image()">	
+	
+	<div id="wrap">
+		<p>Man has need for an intercessor! The law of the flesh works against everything spiritual</p>
+		<p>Paul was afraid of his own flesh. He said he knew that there was nothing good in his flesh</p>
+		<p>To intercede means to intervene,interfere or to mediate. Intercession means to come between so as to modify the course of events.An interceding person becomes situated between things.</p>
+	</div>	
+	
+	<button onclick="new_paragraph()" id="but">Click to read more</button>
+	<button onclick="remove_elements()" id="but">Click to remove element</button>
+	<br><br>
+	<button onclick="display_text()" id="put">Click once</button>
+	<br><br>
+	<h1>Click on the button below to search us on google</h1>
+	<button onclick="redirect_out()" id="cut">Click to search on google</button>
+	
+	<!--
+	   <div id="header">
+	        <ul>
+				    <li><a href="index.html">Home</a></li>
+					<li><a href="abt3_us.html">About</a></li>
+					<li><a href="contact2.html">Contact</a></li>
+			</ul>	 
+				 
+	   </div>
+	
+	   
+	   <div id="menu">
+	             <ul>
+				    <li><a href="index.html">Home</a></li>
+					<li><a href="abt3_us.html">About</a></li>
+					<li><a href="contact2.html">Contact</a></li>
+				 
+				 
+				 
+		</ul>
+	   
+	</div>
+	
+	 <div >        
+			 <ul>
+				    <li class="button"><a href="index.html">Home</a></li>
+					<li class="button"><a href="abt3_us.html">About</a></li>
+					<li class="button"><a href="contact2.html">Contact</a></li>
+	   			 
+			</ul>
+	</div>
+	<br><br>
+    -->
+	<div>
+		<ul>
+			<li class="my_button"><a href="index.html">Home</a></li>
+			<li class="my_button"><a href="about.html">About Us</a></li>
+			<li class="my_button"><a href="contact.html">Contact</a></li>
+			<li class="my_button"><a href="services.html">Services</a></li>
+			
+		</ul>
+	
+	</div>
+	<div id="box3"></div>
+	
+	<div>
+        <h4>Fill in this form</h4>
+         <form class="reg_form" action="success.html" method="post" onsubmit="return validate_form()">
+            <div class="row">
+				 <label for="name">Name:</label>
+				 <input type="text" id="name" name="name" placeholder="enter your name">
+			</div>
+			<br>
+			<div class="row">
+				 <label for="Address">Address:</label>
+				 <input type="text" id="Address"name="address" placeholder="enter your Address">
+			 </div>
+			 <br>
+			 <div class="row">
+				 <label for="phone">Phone:</label>
+				 <input type="phone" id="Phone"name="phone" placeholder="enter your phone">
+			 </div>
+			 <br>
+			 <div class="row">
+				 <label for="Email">Email:</label>
+				 <input type="emai" id="Email"name="emai" placeholder="enter your email">
+			 </div>
+			 <br>
+			 <div class="row">
+				 <label for="website">Website:</label>
+				 <input type="text" id="website"name="name" placeholder="enter your website">
+             <br><br>
+			 <button type="submit" onsubmit="validate_form()">Register</button><br><br>
+			 
+	</div
+		 
+		</form>
+		<br><br>
+	<!--
+	</div>
+	<br><br>
+	<div id="box1"></div><br><br>
+	<div id="box2"></div><br><br>
+	<iframe frameborder="1" width="300" height="300" id="Personal" Name="Name" src="abt3_us.html"</iframe>
+	<a href="Contact2.html" target="Personal">Contact us</a><br><br>
+	  <div id="box3"></div><br><br>
+	  
+	  <p id="shadow">This is oracle of christ ministry</p>
+	  
+	
+	
+	
+	<!--
+	<h3>oracle of christ ministry</h3>
+	    <h2 id="sub">You are welcome to heroic website</h2>
+	   <p class="primary">This website deal with online computer courses</p>
+	   <p>heroic online institute was founded by <em>amb uche joe</em></p>
+	   <p class="primary">You can visit our website and see the list of all our courses</p>
+	   <p>The film is also dealing on ebook</p>
+	   <div>
+	        <p>oracle is a bible believing church</p>
+		</div>	
+	   
+		
+		
+		<div id="sidebar">
+		
+		
+		</div>
+	   
+	   <div id="main">
+	     <h4>Christ terbanacle internation worship center</h4>
+	   
+	   <p class="para1">1, A…….is a<span id="spa";> trained and certified person</span> in charge of giving first aid care(a) Nurse (b) Doctor (c) Pharmacist (d) First aider
+2, Which of the following is not a material in the first aid box (a) Cotton wool (b) Spirit (c) pot (d) Plaster
+3, Which of the following is a principle of first aid (a) Breathing (b) Danger (c) Respiration (d) Growth
+4, The process of cutting down a tree in the forest for timber use is referred to as….(a) Wood seasoning (b) Timber felling (c) Wood consersion (d) Lumbering
+5, The process of sawing logs of wood into commercial or marketable size is called….(a) Tree felling (b) Timber felling (c) Wood conversion (d) Lumbering
+</p>
+<p class="para1">1, A…….is a trained and certified person in charge of giving first aid care(a) Nurse (b) Doctor (c) Pharmacist (d) First aider
+2, Which of the following is not a material in the first aid box (a) Cotton wool (b) Spirit (c) pot (d) Plaster
+3, Which of the following is a principle of first aid (a) Breathing (b) Danger (c) Respiration (d) Growth
+4, The process of cutting down a tree in the forest for timber use is referred to as….(a) Wood seasoning (b) Timber felling (c) Wood consersion (d) Lumbering
+5, The process of sawing logs of wood into commercial or marketable size is called….(a) Tree felling (b) Timber felling (c) Wood conversion (d) Lumbering
+</p>
+<p class="para1">1, A…….is a trained and certified person in charge of giving first aid care(a) Nurse (b) Doctor (c) Pharmacist (d) First aider
+2, Which of the following is not a material in the first aid box (a) Cotton wool (b) Spirit (c) pot (d) Plaster
+3, Which of the following is a principle of first aid (a) Breathing (b) Danger (c) Respiration (d) Growth
+4, The process of cutting down a tree in the forest for timber use is referred to as….(a) Wood seasoning (b) Timber felling (c) Wood consersion (d) Lumbering
+5, The process of sawing logs of wood into commercial or marketable size is called….(a) Tree felling (b) Timber felling (c) Wood conversion (d) Lumbering
+</p>
+<p id="para4">1, A…….is a trained and certified person in charge of giving first aid care(a) Nurse (b) Doctor (c) Pharmacist (d) First aider
+2, Which of the following is not a material in the first aid box (a) Cotton wool (b) Spirit (c) pot (d) Plaster
+3, Which of the following is a principle of first aid (a) Breathing (b) Danger (c) Respiration (d) Growth
+4, The process of cutting down a tree in the forest for timber use is referred to as….(a) Wood seasoning (b) Timber felling (c) Wood consersion (d) Lumbering
+5, The process of sawing logs of wood into <span>commercial or marketable</span> size is called….(a) Tree felling (b) Timber felling (c) Wood conversion (d) Lumbering
+</p><br><br>
+  <a href="abt3_us.html">click to see about us</a><br><br>
+  <a href="contact2.html">click to see our contact</a><br><br>   
+	   
+	   </div>
+	   
+	   <div id="footer">
+	   
+	   	   <p>1, A…….is a<span id="spa";> trained and certified person</span> in charge of giving first aid care(a) Nurse (b) Doctor (c) Pharmacist (d) First aider
+2, Which of the following is not a material in the first aid box (a) Cotton wool (b) Spirit (c) pot (d) Plaster
+3, Which of the following is a principle of first aid (a) Breathing (b) Danger (c) Respiration (d) Growth
+4, The process of cutting down a tree in the forest for timber use is referred to as….(a) Wood seasoning (b) Timber felling (c) Wood consersion (d) Lumbering
+5, The process of sawing logs of wood into commercial or marketable size is called….(a) Tree felling (b) Timber felling (c) Wood conversion (d) Lumbering
+</p>
+		   <p>1, A…….is a<span id="spa";> trained and certified person</span> in charge of giving first aid care(a) Nurse (b) Doctor (c) Pharmacist (d) First aider
+2, Which of the following is not a material in the first aid box (a) Cotton wool (b) Spirit (c) pot (d) Plaster
+3, Which of the following is a principle of first aid (a) Breathing (b) Danger (c) Respiration (d) Growth
+4, The process of cutting down a tree in the forest for timber use is referred to as….(a) Wood seasoning (b) Timber felling (c) Wood consersion (d) Lumbering
+5, The process of sawing logs of wood into commercial or marketable size is called….(a) Tree felling (b) Timber felling (c) Wood conversion (d) Lumbering
+</p>   
+	   
+	   </div>
+	   <div id="footer2">
+	   
+	   	   <p>1, A…….is a<span id="spa";> trained and certified person</span> in charge of giving first aid care(a) Nurse (b) Doctor (c) Pharmacist (d) First aider
+2, Which of the following is not a material in the first aid box (a) Cotton wool (b) Spirit (c) pot (d) Plaster
+3, Which of the following is a principle of first aid (a) Breathing (b) Danger (c) Respiration (d) Growth
+4, The process of cutting down a tree in the forest for timber use is referred to as….(a) Wood seasoning (b) Timber felling (c) Wood consersion (d) Lumbering
+5, The process of sawing logs of wood into commercial or marketable size is called….(a) Tree felling (b) Timber felling (c) Wood conversion (d) Lumbering
+</p>
+		   <p>1, A…….is a<span id="spa";> trained and certified person</span> in charge of giving first aid care(a) Nurse (b) Doctor (c) Pharmacist (d) First aider
+2, Which of the following is not a material in the first aid box (a) Cotton wool (b) Spirit (c) pot (d) Plaster
+3, Which of the following is a principle of first aid (a) Breathing (b) Danger (c) Respiration (d) Growth
+4, The process of cutting down a tree in the forest for timber use is referred to as….(a) Wood seasoning (b) Timber felling (c) Wood consersion (d) Lumbering
+5, The process of sawing logs of wood into commercial or marketable size is called….(a) Tree felling (b) Timber felling (c) Wood conversion (d) Lumbering
+</p>   
+	   
+	</div>
+	<br><br>
+	<button class="button"><a href="contact2.html">Register</a></button>
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	   
+	  
+	   <h1 class="underline">You are welcome to heroic website</h1>
+	   
+	   <h2 style="color:black; font-family:verdana; text-decoration:underline;">Creative and innovation</h2>
+	   <h3 class="good">oracle of christ ministry</h3>
+	    <h1 class="underline">You are welcome to heroic website</h1>
+	   <p class="first_paragraph underline">This website deal with online computer courses</p>
+	   <p class="first_paragraph">heroic online institute was founded by <em>amb uche joe</em></p>
+	   <p class="second_paragraph underline">You can visit our website and see the list of all our courses</p>
+	   <p class="second_paragraph">The film is also dealing on ebook</p>
+	   
+	   
+	   
+	   
+	   <blockquote class="underline">This is one of the best online computer training</blockquote>
+	   
+	  
+	-->
+	
+	
+	<script src="script7.js"></script>
+    <b>List of courses offered by gramy computer institute</b><br>
+	<input type="checkbox" name="name" checked="checked">Web Development <br>
+	<input type="checkbox" name="name">Graphics Design <br>
+	<input type="checkbox" name="name">Video Editing <br>
+	<input type="checkbox" name="name">Micro soft <br>
+	<input type="checkbox" name="name">Digital Marketing<br><br>
+	<input type="number" name="name" min="0" max="50"><br><br>
+	
+	<select>
+		<option name="web_development">Web Development</option>
+		<option name="graphic">Graphics</option>
+		<option name="video_editing">Video Editing</option>
+		<option name="mobile_app_development">Mobile App Development</option>
+		<option name="data_processing">Data Processing</option>
+		<option name="digital_marketing">Digital Marketing</option>
+	
+	</select>
+	<br><br>
+	<audio controls autoplay loop draggable="true">
+	<source src="morocco.mp3">
+	</audio>
+	<br><br>
+	<input type="textarea" rows="300" cols="500">
+	<br><br>
+	<iframe frameborder="1" width="200" height="200" src="about_us.html" name="about" id="about"></iframe>
+	<br><br>
+	<p style="color: blue; font-family: sans-serif; text-decoration: underline; font-size: 30px;">Welcome to royalmastry restate company, your safety and comfort is our mandate</P>
+	
+	
+	
+	
+	
+	
+	</body>
+
+
+</html>
